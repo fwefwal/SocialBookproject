@@ -1,0 +1,261 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.page {
+  padding: 25px 15px;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-image: url('/public/sakura.gif');
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.new-post {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 10px 10px 10px 10px;
+  border: #dc867e solid 2px;
+}
+
+.posts {
+  display: grid;
+  gap: 16px;
+  border-width: 10px;
+  border-color: #ff1500;
+}
+
+.post-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 10px 5px rgba(255, 0, 0, 0.15);
+  border: 2px solid #dc867e;
+}
+
+.post-text {
+  font-size: 16px;
+  margin-bottom: 12px;
+  max-width: 500px;
+  width: 100%;
+  font-size: 24px;
+}
+
+.post-actions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  background: #dc867e;
+  color: #000;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+}
+
+.btn.secondary {
+  background: #898989;
+}
+
+.btn.danger {
+  background: #545454;
+}
+
+.btn-safer {
+  max-width: 20%;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  background: #dc867e;
+  color: #000;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+}
+
+.input {
+  border: #898989 solid 2px;
+  width: 100%;
+  padding: 10px 10px;
+  border-radius: 15px;
+  outline: none;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 20px;
+}
+
+.input-dsk {
+  border: #dc867e solid 2px;
+  width: 100%;
+  padding: 10px 20px;
+  border-radius: 15px;
+  outline: none;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 16px;
+}
+
+.comments {
+  padding-top: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.add-comment {
+  display: flex;
+  gap: 10px;
+}
+
+.comment {
+  display: flex;
+  min-width: 20%;
+  width: 85%;
+  justify-content: space-between;
+  gap: 10px;
+  background: #fff;
+  border: 1px solid #898989;
+  padding: 10px 12px;
+  border-radius: 15px;
+  font-size: 16px;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+.comment-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  gap: 20px;
+}
+
+.link {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.link.danger {
+  color: #1F1F1F;
+}
+
+
+.muchline {
+  border-top: 1px solid #9C9C9C;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.modal {
+  width: min(640px, 100%);
+  background: white;
+  border-radius: 15px;
+  padding: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  border: #dc867e 2px solid;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: #dc867e10;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+
+.modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+
+}
+
+.modal-title {
+  margin: 0;
+  font-size: 18px;
+
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.icon-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.title {
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 20px;
+  margin-left: -55%;
+  margin-top: -3%;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+.textarea {
+  width: 100%;
+  /* min-width: 20%; */
+  resize: none;
+  border-radius: 15px;
+  border: 1px solid #d0d7de;
+  padding: 10px 12px;
+  outline: none;
+  resize: vertical;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
